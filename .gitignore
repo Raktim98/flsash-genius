@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Environment variables / API keys
+.env
+.env.local
+.env.*
+!.env.example
+
+# Build output
+dist/
+.output/
+.vinxi/
+
+# OS files
+.DS_Store
+Thumbs.db
+# Workspace configuration
+.workspace/
